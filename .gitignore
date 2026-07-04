@@ -37,3 +37,4 @@ __screenshots__/
 
 # Build
 public/precompiled/*
+public/articles/index.json

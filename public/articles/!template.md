@@ -1,5 +1,6 @@
 # Article Title
 
+<!--
 cato: category-name
 
 labels:
@@ -7,6 +8,7 @@ labels:
 - label1
 - label2
 - label3
+-->
 
 time: 2024-01-15
 
