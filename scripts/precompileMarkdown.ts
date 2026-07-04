@@ -12,7 +12,7 @@ import remarkParse from 'remark-parse'
 import remarkRehype from 'remark-rehype'
 import { unified } from 'unified'
 import rehypeStarryNight from 'rehype-starry-night'
-import rehypeMermaid from 'rehype-mermaid'
+// import rehypeMermaid from 'rehype-mermaid'
 import toc from '@jsdevtools/rehype-toc'
 /**
  * Normalize LaTeX math delimiters:
@@ -95,7 +95,7 @@ const processor = unified()
   .use(rehypeKatex)
   .use(rehypeFormat)
   .use(rehypeStarryNight)
-  .use(rehypeMermaid, { strategy: "inline-svg" })
+  // .use(rehypeMermaid, { strategy: "inline-svg" })
   .use(rehypeStringify)
   .use(rehypeSlug)
   .use(toc, { headings: ['h2', 'h3'] })

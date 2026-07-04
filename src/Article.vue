@@ -35,17 +35,17 @@ const reload = async () => {
 
   // Try precompiled HTML first
   const precompiledResponse = await fetch(precompiledURL.value + filename.replace('.md', '.html'));
-
-  if (precompiledResponse.ok) {
+  const t = await precompiledResponse.text()
+  if (precompiledResponse.ok && !t.includes("id=\"app\"")) {
     // Use precompiled HTML
-    html.value = await precompiledResponse.text();
+    html.value = t;
     const mdResponse = await fetch(baseURL.value + filename);
     md.value = await mdResponse.text();
   } else {
     // Fall back to runtime markdown processing
     console.log('Precompiled HTML not found, using runtime processing:', filename);
     const mdResponse = await fetch(baseURL.value + filename);
-    md.value = html.value = await mdResponse.text();
+    md.value = html.value = (await mdResponse.text()).split("\n").join("<br>");
   }
 };
 

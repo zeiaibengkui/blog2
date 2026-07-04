@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "filename": "检讨.md",
+      "title": "检讨",
+      "brief": "今天我把手机带到了学校去，放学时忘拿了。好心的同学们捡到了它，并把它交给了负责任的符老师。",
+      "cato": "general",
+      "labels": [
+        "regret",
+        "反思"
+      ],
+      "time": "2026.7.4",
+      "length": 2
+    },
+    {
       "filename": "yjr_meeting_notes.md",
       "title": "YJR 学习方法总结",
       "brief": "小学一般，初中从年级六百多名到中考隐分，高中保持领先并学习物竞，考取北大计算机系。",
@@ -160,15 +172,22 @@
         "CHANGELOG.md"
       ]
     },
-    "IT": {
+    "general": {
       "color": "#10B981",
+      "count": 1,
+      "articles": [
+        "检讨.md"
+      ]
+    },
+    "IT": {
+      "color": "#F59E0B",
       "count": 1,
       "articles": [
         "general_information_storage_means.md"
       ]
     },
     "learn": {
-      "color": "#F59E0B",
+      "color": "#EF4444",
       "count": 4,
       "articles": [
         "2026年4月24日.md",
@@ -178,49 +197,49 @@
       ]
     },
     "media": {
-      "color": "#EF4444",
+      "color": "#8B5CF6",
       "count": 1,
       "articles": [
         "bili.md"
       ]
     },
     "philosophy": {
-      "color": "#8B5CF6",
+      "color": "#EC4899",
       "count": 1,
       "articles": [
         "why-am-not-i-born-to-be-rich.md"
       ]
     },
     "review": {
-      "color": "#EC4899",
+      "color": "#06B6D4",
       "count": 1,
       "articles": [
         "selfref.md"
       ]
     },
     "social": {
-      "color": "#06B6D4",
+      "color": "#84CC16",
       "count": 1,
       "articles": [
         "I love decision trees.md"
       ]
     },
     "study": {
-      "color": "#84CC16",
+      "color": "#F97316",
       "count": 1,
       "articles": [
         "高一上学期期末考试.md"
       ]
     },
     "tutorial": {
-      "color": "#F97316",
+      "color": "#6366F1",
       "count": 1,
       "articles": [
         "markdown-tutor.md"
       ]
     },
     "uncategorized": {
-      "color": "#6366F1",
+      "color": "#14B8A6",
       "count": 1,
       "articles": [
         "约化质量,资用能.md"
@@ -365,18 +384,32 @@
         "why-am-not-i-born-to-be-rich.md"
       ]
     },
-    "social": {
+    "regret": {
       "color": "#DB2777",
+      "count": 1,
+      "articles": [
+        "检讨.md"
+      ]
+    },
+    "social": {
+      "color": "#3B82F6",
       "count": 1,
       "articles": [
         "yjr_meeting_notes.md"
       ]
     },
     "video": {
-      "color": "#3B82F6",
+      "color": "#10B981",
       "count": 1,
       "articles": [
         "bili.md"
+      ]
+    },
+    "反思": {
+      "color": "#F59E0B",
+      "count": 1,
+      "articles": [
+        "检讨.md"
       ]
     }
   }
