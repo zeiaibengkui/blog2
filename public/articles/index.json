@@ -1,9 +1,27 @@
 {
   "articles": [
     {
+      "filename": "平衡树.md",
+      "title": "平衡树",
+      "brief": "(No brief)",
+      "cato": "oi",
+      "labels": [],
+      "time": "2026.7.6",
+      "length": 1
+    },
+    {
+      "filename": "网络流.md",
+      "title": "网络流",
+      "brief": "<https://chat.deepseek.com/a/chat/s/34d51cc0-978b-44bf-9626-1c7cfc91ee04>",
+      "cato": "oi",
+      "labels": [],
+      "time": "2026.7.6",
+      "length": 6
+    },
+    {
       "filename": "2026年AI相关考试分析及反思.md",
       "title": "2026年AI相关考试分析及反思",
-      "brief": "由CCF举办，偏向transformer调库，较为简单。",
+      "brief": "<https://lmcc.ccf.org.cn/>",
       "cato": "review",
       "labels": [
         "oi",
@@ -146,6 +164,14 @@
       "length": 7
     },
     {
+      "filename": "数论.md",
+      "title": "数论",
+      "brief": "它是数论函数空间上的二元运算，定义为：",
+      "cato": "uncategorized",
+      "labels": [],
+      "length": 13
+    },
+    {
       "filename": "约化质量,资用能.md",
       "title": "质点系动能定理与约化质量笔记",
       "brief": "**表达式**",
@@ -192,15 +218,23 @@
         "bili.md"
       ]
     },
-    "philosophy": {
+    "oi": {
       "color": "#EC4899",
+      "count": 2,
+      "articles": [
+        "平衡树.md",
+        "网络流.md"
+      ]
+    },
+    "philosophy": {
+      "color": "#06B6D4",
       "count": 1,
       "articles": [
         "why-am-not-i-born-to-be-rich.md"
       ]
     },
     "review": {
-      "color": "#06B6D4",
+      "color": "#84CC16",
       "count": 2,
       "articles": [
         "2026年AI相关考试分析及反思.md",
@@ -208,23 +242,24 @@
       ]
     },
     "social": {
-      "color": "#84CC16",
+      "color": "#F97316",
       "count": 1,
       "articles": [
         "I love decision trees.md"
       ]
     },
     "tutorial": {
-      "color": "#F97316",
+      "color": "#6366F1",
       "count": 1,
       "articles": [
         "markdown-tutor.md"
       ]
     },
     "uncategorized": {
-      "color": "#6366F1",
-      "count": 1,
+      "color": "#14B8A6",
+      "count": 2,
       "articles": [
+        "数论.md",
         "约化质量,资用能.md"
       ]
     }
