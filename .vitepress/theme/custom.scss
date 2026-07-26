@@ -87,9 +87,6 @@ html.dark {
     opacity: 0;
     transform-origin: 0 100vh;
   }
-  50% {
-    //transform:translateY(-5px) ;
-  }
   100% {
     transform:  translateZ(0);
     filter: blur(0);
