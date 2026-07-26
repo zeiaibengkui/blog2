@@ -1,6 +1,5 @@
 allowBuilds:
-  '@parcel/watcher': true
   esbuild: true
   vue-demi: true
-onlyBuiltDependencies:
-  - esbuild
+overrides:
+  vite-plugin-inspect: ~0.8.9

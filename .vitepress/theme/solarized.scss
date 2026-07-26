@@ -1,0 +1,78 @@
+body[data-bs-theme="light"] {
+    --bs-body-bg: #fdf6e3;
+    --bs-body-bg-rgb: 253, 246, 227;
+    --bs-body-color: #657b83;
+    --bs-body-color-rgb: 101, 123, 131;
+    --bs-body-font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', sans-serif;
+
+    --bs-heading-color: #586e75;
+    --bs-link-color: #268bd2;
+    --bs-link-hover-color: #2aa198;
+    --bs-link-decoration: none;
+    --bs-link-hover-decoration: underline;
+
+    --bs-border-color: #93a1a1;
+    --bs-border-color-rgb: 147, 161, 161;
+    --bs-border-width: 1px;
+    --bs-border-radius: 0.375rem;
+
+    --bs-focus-ring-color: rgba(42, 161, 152, 0.25);
+
+    --bs-primary: #268bd2;
+    --bs-primary-rgb: 38, 139, 210;
+    --bs-primary-text-emphasis: #1a5b8c;
+    --bs-primary-bg-subtle: #e9f3fa;
+    --bs-primary-border-subtle: #b8d6f0;
+
+    --bs-secondary: #839496;
+    --bs-secondary-rgb: 131, 148, 150;
+
+    --bs-success: #859900;
+    --bs-danger: #dc322f;
+    --bs-warning: #b58900;
+    --bs-info: #2aa198;
+    --bs-light: #eee8d5;
+    --bs-dark: #586e75;
+
+    --bs-code-color: #d33682;
+    --bs-body-bg-secondary: #eee8d5;
+    --bs-emphasis-color: #586e75;
+
+    --bs-card-bg: #fdf6e3;
+    --bs-card-border-color: #93a1a1;
+    --bs-card-cap-bg: #eee8d5;
+    --bs-dropdown-bg: #fdf6e3;
+    --bs-dropdown-border-color: #93a1a1;
+    --bs-dropdown-link-color: #657b83;
+    --bs-dropdown-link-hover-bg: #eee8d5;
+    --bs-dropdown-link-hover-color: #586e75;
+
+    --bs-table-bg: transparent;
+    --bs-table-striped-bg: rgba(238, 232, 213, 0.5);
+    --bs-table-hover-bg: rgba(147, 161, 161, 0.15);
+    --bs-table-border-color: #93a1a1;
+
+    --bs-btn-color: #657b83;
+    --bs-btn-border-color: #93a1a1;
+    --bs-btn-hover-bg: #eee8d5;
+    --bs-btn-active-bg: #e2dbcd;
+
+    --bs-input-bg: #fdf6e3;
+    --bs-input-color: #657b83;
+    --bs-input-border-color: #93a1a1;
+    --bs-input-focus-border-color: #2aa198;
+    --bs-input-placeholder-color: #93a1a1;
+
+    --bs-list-group-bg: #fdf6e3;
+    --bs-list-group-border-color: #93a1a1;
+    --bs-list-group-hover-bg: #eee8d5;
+    --bs-list-group-active-bg: #268bd2;
+    --bs-list-group-active-color: #fdf6e3;
+
+    --bs-nav-link-color: #268bd2;
+    --bs-nav-link-hover-color: #1a5b8c;
+    --bs-nav-tabs-link-active-bg: #fdf6e3;
+
+    --bs-modal-bg: #fdf6e3;
+    --bs-modal-border-color: #93a1a1;
+}

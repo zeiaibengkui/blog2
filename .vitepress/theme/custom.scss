@@ -1,0 +1,98 @@
+@import 'bootstrap/scss/bootstrap';
+@import './solarized';
+
+
+
+[data-bs-theme="dark"] ,.bg-transparent {
+  --bs-body-bg: #00000000;
+}
+
+* {
+  scroll-behavior: smooth;
+  scrollbar-color: var(--bs-primary) transparent;
+}
+
+
+// Override VitePress CSS variables to match Bootstrap
+:root {
+  --vp-c-bg: #fdf6e3;
+  --vp-c-bg-alt: #fdf6e3;
+  --vp-c-bg-elv: #fdf6e3;
+  --vp-c-bg-soft: #eee8d5;
+  --vp-c-text-1: #657b83;
+  --vp-c-text-2: #839496;
+  --vp-c-text-3: #93a1a1;
+  --vp-c-brand-1: #268bd2;
+  --vp-c-brand-2: #268bd2;
+  --vp-c-brand-3: #1a5b8c;
+  --vp-c-gutter: #eee8d5;
+  --vp-c-divider: #93a1a1;
+  --vp-font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --vp-font-family-mono: 'Fira Code', 'Cascadia Code', monospace;
+  --vp-sidebar-width: 0px;
+  --vp-layout-max-width: 100%;
+}
+
+html.dark {
+  --vp-c-bg: #21252900;
+  --vp-c-bg-alt: #212529;
+  --vp-c-bg-elv: #212529;
+  --vp-c-bg-soft: #2b3035;
+  --vp-c-text-1: #dee2e6;
+  --vp-c-text-2: #adb5bd;
+  --vp-c-text-3: #6c757d;
+  --vp-c-brand-1: #268bd2;
+  --vp-c-brand-2: #268bd2;
+  --vp-c-brand-3: #6db3e6;
+  --vp-c-gutter: #2b3035;
+  --vp-c-divider: #495057;
+}
+
+.VPNavBar {
+  backdrop-filter: blur(5px) !important;
+  background-color: #ffffff00 !important;
+  box-shadow: #00000035 1px 3px 5px ;
+}
+
+// Content styling
+.vp-doc {
+  a { color: var(--bs-link-color, #268bd2); }
+  h1, h2, h3, h4, h5, h6 { color: var(--bs-heading-color, #586e75); }
+}
+
+// Wallpaper canvas positioning
+#bg {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: -1;
+}
+
+#bgL {
+  position: fixed;
+  inset: auto 0 0 auto;
+  background: var(--bs-body-bg);
+  z-index: -1;
+}
+
+// Page navigation transition
+.VPDoc, .VPPage {
+  animation: bounce-in 1s ease-in-out;
+}
+
+@keyframes bounce-in {
+  0% {
+    transform: perspective(100vh) translateZ(-25px);
+    filter: blur(2px);
+    opacity: 0;
+    transform-origin: 0 100vh;
+  }
+  50% {
+    //transform:translateY(-5px) ;
+  }
+  100% {
+    transform:  translateZ(0);
+    filter: blur(0);
+    opacity: 1;
+  }
+}

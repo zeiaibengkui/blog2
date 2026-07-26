@@ -1,0 +1,46 @@
+{
+  "hash": "a19ae42a",
+  "configHash": "49599b9e",
+  "lockfileHash": "f1f0ec25",
+  "browserHash": "edde17ec",
+  "optimized": {
+    "vue": {
+      "src": "../../../node_modules/.pnpm/vue@3.5.40_typescript@7.0.2/node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "63e847e1",
+      "needsInterop": false
+    },
+    "vitepress > @vue/devtools-api": {
+      "src": "../../../node_modules/.pnpm/@vue+devtools-api@7.7.10/node_modules/@vue/devtools-api/dist/index.js",
+      "file": "vitepress___@vue_devtools-api.js",
+      "fileHash": "3b2c058c",
+      "needsInterop": false
+    },
+    "vitepress > @vueuse/core": {
+      "src": "../../../node_modules/.pnpm/@vueuse+core@12.8.2_typescript@7.0.2/node_modules/@vueuse/core/index.mjs",
+      "file": "vitepress___@vueuse_core.js",
+      "fileHash": "a8af13a6",
+      "needsInterop": false
+    },
+    "mafs-vue": {
+      "src": "../../../node_modules/.pnpm/mafs-vue@0.16.2_typescript@7.0.2/node_modules/mafs-vue/dist/index.mjs",
+      "file": "mafs-vue.js",
+      "fileHash": "6224a204",
+      "needsInterop": false
+    },
+    "@giscus/vue": {
+      "src": "../../../node_modules/.pnpm/@giscus+vue@3.1.1_vue@3.5.40_typescript@7.0.2_/node_modules/@giscus/vue/dist/index.js",
+      "file": "@giscus_vue.js",
+      "fileHash": "95670a81",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-6KNCG46H": {
+      "file": "chunk-6KNCG46H.js"
+    },
+    "giscus-Ci9LqPcC-DNFE3BOH": {
+      "file": "giscus-Ci9LqPcC-DNFE3BOH.js"
+    }
+  }
+}
