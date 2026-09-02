@@ -1,25 +1,30 @@
 {
-  "name": "blog2",
-  "version": "1.0.0",
-  "private": false,
-  "type": "module",
-  "scripts": {
-    "dev": "vitepress dev",
-    "build": "vitepress build",
-    "preview": "vitepress preview"
-  },
-  "dependencies": {
-    "@giscus/vue": "^3.1.1",
-    "bootstrap": "^5.3.8",
-    "mafs-vue": "^0.16.2",
-    "markdown-it-katex": "^2.0.3",
-    "vue": "^3.5.32"
-  },
-  "devDependencies": {
-    "@types/node": "^26.1.1",
-    "sass-embedded": "^1.100.0",
-    "typescript": "~7.0.2",
-    "vite-plugin-vue-devtools": "^7.7.10",
-    "vitepress": "^1.6.3"
-  }
+    "name": "blog2",
+    "version": "1.0.0",
+    "private": false,
+    "type": "module",
+    "scripts": {
+        "dev": "vitepress dev",
+        "build": "vitepress build",
+        "preview": "vitepress preview"
+    },
+    "dependencies": {
+        "@giscus/vue": "^3.1.1",
+        "bootstrap": "^5.3.8",
+        "mafs-vue": "^0.16.2",
+        "markdown-it-katex": "^2.0.3",
+        "vue": "^3.5.32"
+    },
+    "devDependencies": {
+        "@types/node": "^26.1.1",
+        "sass-embedded": "^1.100.0",
+        "typescript": "~7.0.2",
+        "vite-plugin-vue-devtools": "^7.7.10",
+        "vitepress": "^1.6.3"
+    },
+    "allowScripts": {
+        "dev": true,
+        "build": true,
+        "preview": true
+    }
 }
