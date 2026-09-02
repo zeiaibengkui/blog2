@@ -38,8 +38,6 @@ jobs:
                   key: ${{ runner.os }}-pnpm-${{ hashFiles('pnpm-lock.yaml') }}
                   restore-keys: |
                       ${{ runner.os }}-pnpm-
-            - name: Approve build scripts
-              run: pnpm approve-builds --yes
             - name: Install dependencies
               run: pnpm install --frozen-lockfile
             - name: Build

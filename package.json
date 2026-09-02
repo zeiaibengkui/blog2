@@ -22,9 +22,13 @@
         "vite-plugin-vue-devtools": "^7.7.10",
         "vitepress": "^1.6.3"
     },
+<<<<<<< HEAD
     "allowScripts": {
         "dev": true,
         "build": true,
         "preview": true
     }
+=======
+    "onlyBuiltDependencies": true
+>>>>>>> fcf9ccf (ah)
 }
